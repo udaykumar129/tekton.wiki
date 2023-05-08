@@ -4,3 +4,5 @@
 * started off as a Knative build project
 * runs on kuberentes
 * uses CRDs to extend Kuberentes
+
+![image](https://user-images.githubusercontent.com/94217899/236737664-6dc4da25-2ee8-4910-a3ce-13821b1b9bb8.png)
